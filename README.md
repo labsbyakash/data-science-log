@@ -6,3 +6,4 @@
 - Day 04 - OOPS
 - Day 05 - Modules
 - Day 06 - NumPY
+- Day 07 - NumPY Random
